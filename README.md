@@ -1,7 +1,5 @@
 # Kunal Baldava
 
-[kvnalb.com](https://kvnalb.com/)
-
 I study data science and applied math at UC Berkeley. Previously, I studied economics, sociology and law at Sciences Po Paris.
 
 **Now** · Evals, post-training data, context engineering and interfaces.
